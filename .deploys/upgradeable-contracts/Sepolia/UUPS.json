@@ -1,0 +1,12 @@
+{
+  "id": 11155111,
+  "network": "Sepolia",
+  "deployments": {
+    "0xcb16a849fb175d857d7dea1ccfcf7795462f024b": {
+      "date": "2025-09-10T04:58:27.167Z",
+      "contractName": "ITC_Token",
+      "fork": "london",
+      "implementationAddress": "0x115AcC203d687c71d69376F4559B55A4440F2a09"
+    }
+  }
+}
