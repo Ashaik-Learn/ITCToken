@@ -4,5 +4,12 @@ ICT_Token contract
 0x115acc203d687c71d69376f4559b55a4440f2a09
 
 
-ICT Token Proxy contract
+ICT Token Proxy contract--------
 0xCb16A849Fb175d857d7DeA1cCfCf7795462F024b
+
+
+Presale base contract
+0x18e48dc314bc23dfa6951aa284bdb2f9f7268eca
+
+Presale Proxy contract-----
+
